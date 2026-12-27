@@ -1,0 +1,12 @@
+# ascii-animation-tools dependencies
+# Install with: pip install -r requirements.txt
+# Requires Python 3.10+ (the official Windows / macOS installers bundle tkinter; on Linux also install python3-tk)
+
+# --- Required ---
+Pillow>=10.0            # still-image reading, PNG/JPEG/GIF encoding, glyph atlas rendering
+numpy>=1.24             # brightness, character mapping, atlas blending (fully vectorised)
+imageio-ffmpeg>=0.4.9   # bundled FFmpeg binary: video decoding, GIF writing, MP4 encoding and audio mux
+
+# --- Optional: fallback video decoders when FFmpeg is missing (install either one) ---
+# opencv-python-headless>=4.8
+# imageio>=2.31
